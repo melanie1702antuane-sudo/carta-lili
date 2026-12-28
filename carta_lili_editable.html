@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Lili ♡</title>
+<style> .polaroid {
+  background: #f5f3ef;
+  padding: 10px 10px 30px;
+  border-radius: 3px;
+  width: 85%;
+  max-width: 300px;
+  margin: 20px auto;
+  transform: rotate(-2deg);
+  box-shadow: 0 5px 18px #00000066;
+}
+
+.polaroid img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  object-position: center 30%;
+  display: block;
+}
+
+.polaroid p {
+  color: #333;
+  text-align: center;
+  font-size: 13px;
+  margin: 14px 0 0;
+}
+:root{--bg:#080c15;--panel:#151e30;--panel2:#1b2940;--silver:#d5deed;--muted:#91a2bf;--line:#40516e}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at top,#17243b 0%,#080c15 55%);color:var(--silver);font-family:Georgia,serif;min-height:100vh}
+main{width:min(760px,92%);margin:0 auto;padding:28px 0 50px}
+header{text-align:center;padding:12px 0 25px}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;color:#9fb8df}
+.hero-img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 18px;
+  border: 1px solid #52617a;
+  background: #111a2a;
+}
+h1{font-size:clamp(38px,8vw,64px);font-weight:normal;font-style:italic;margin:18px 0 5px}
+.subtitle{font:12px Arial,sans-serif;letter-spacing:2px;color:var(--muted)}
+.date{margin-top:18px;color:#bac6d9;font:12px Arial,sans-serif;letter-spacing:2px}
+.intro{max-width:480px;margin:18px auto;color:#aebbd0;line-height:1.7}
+.decoration{color:#bfcadd;letter-spacing:13px;font-size:19px;margin:15px}
+h2{text-align:center;font-size:22px;font-weight:normal;margin:30px 0 18px}
+.envelope{background:linear-gradient(135deg,var(--panel),#101827);border:1px solid #354662;border-radius:15px;margin:13px 0;overflow:hidden;box-shadow:0 8px 24px #0005}
+.envelope button{width:100%;background:none;border:0;color:inherit;padding:18px;text-align:left;display:flex;align-items:center;gap:14px;cursor:pointer}
+.envelope button:hover{background:#ffffff08}
+.env-icon{font-size:25px}
+.env-title{flex:1}
+.env-title strong{display:block;font-size:17px;font-weight:normal}
+.env-title small{display:block;font:11px Arial,sans-serif;color:var(--muted);margin-top:5px;letter-spacing:.5px}
+.chevron{color:#a9bddf;font:20px Arial;transition:transform .25s}
+.envelope.open .chevron{transform:rotate(180deg)}
+.content{display:none;padding:0 18px 20px;animation:reveal .35s ease}
+.envelope.open .content{display:block}
+.content img{width:100%;max-height:330px;object-fit:cover;border-radius:11px;border:1px solid #40516e;background:#101827;margin:2px 0 15px}
+.content h3{font-weight:normal;font-style:italic;font-size:21px;margin:0 0 9px}
+.content p{font-size:16px;line-height:1.75;color:#c3cee0;white-space:pre-wrap;margin:0}
+.note{font:11px Arial,sans-serif;color:#8799b8;margin-top:13px;text-align:right}
+.player {
+  background: linear-gradient(145deg, #171d2a, #0d121d);
+  border: 1px solid #46536a;
+  border-radius: 20px;
+  padding: 24px 18px;
+  margin-top: 12px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.player-art {
+  display: block;
+  width: 230px;
+  height: 230px;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 16px;
+  margin: 0 auto 20px auto;
+  background: #202a3b;
+}
+.track,
+.track-name,
+.artist {
+  text-align: center;
+  width: 100%;
+}
+
+.track {
+  color: #91a4c4;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.track-name {
+  font-size: 21px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 5px;
+}
+
+.artist {
+  color: #aab5c8;
+  font-size: 14px;
+}
+.apple-play {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  color: #111827;
+  font-size: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin: 12px auto;
+  padding-left: 4px;
+}
+#music-progress {
+  width: 100%;
+  max-width: 450px;
+  height: 4px;
+  cursor: pointer;
+  accent-color: white;
+  margin: 8px auto;
+  display: block;
+}
+.track{font:12px Arial,sans-serif;color:#aab8ce;margin-top:17px}
+.track-name{font-size:23px;margin:6px 0 3px}
+.artist{font:13px Arial,sans-serif;color:#9caac1}
+.progress{width:100%;margin:18px 0 3px;accent-color:#dce5f3}
+.times{display:flex;justify-content:space-between;font:10px Arial,sans-serif;color:#8594ae}
+.controls{display:flex;justify-content:center;align-items:center;gap:27px;margin:18px 0}
+.controls button{border:0;background:none;color:#e1e8f4;font-size:22px;cursor:pointer}
+.play{width:55px;height:55px;border-radius:50%!important;background:#e3e9f2!important;color:#111827!important;font-size:23px!important}
+.player-hint{font:11px Arial,sans-serif;color:#8495b2;line-height:1.6}
+footer{text-align:center;color:#8798b5;font:11px Arial,sans-serif;letter-spacing:2px;margin-top:35px}
+@keyframes reveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:520px){.hero-img{height:220px}.controls{gap:19px}}
+.stars {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 10;
+  overflow: hidden;
+}
+
+.stars span {
+  position: absolute;
+  color: #dce5f3;
+  font-size: 19px;
+  opacity: 0.7;
+  animation: sparkle 3s ease-in-out infinite alternate;
+  text-shadow: 0 0 8px #dce5f3;
+}
+
+.stars span:nth-child(1) { top: 12%; left: 8%; }
+.stars span:nth-child(2) { top: 25%; right: 10%; animation-delay: 1s; }
+.stars span:nth-child(3) { top: 48%; left: 5%; animation-delay: 1.5s; }
+.stars span:nth-child(4) { top: 65%; right: 7%; animation-delay: 0.5s; }
+.stars span:nth-child(5) { top: 82%; left: 13%; animation-delay: 2s; }
+.stars span:nth-child(6) { top: 38%; right: 18%; animation-delay: 1.2s; }
+.stars span:nth-child(7) { top: 90%; right: 15%; animation-delay: 0.8s; }
+
+@keyframes sparkle {
+  from {
+    opacity: 0.2;
+    transform: scale(0.7);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.3);
+  }
+}
+.content {
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: max-height 0.7s ease, opacity 0.5s ease;
+}
+
+.envelope.open .content {
+  max-height: 1500px;
+  opacity: 1;
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <!-- CAMBIA esta imagen por una foto de Felix que tengas permiso para usar -->
+  <img class="hero-img" src="reno.jpg" alt="Foto de Felix">
+  <div class="eyebrow">✦ A LITTLE SECRET GIFT ✦</div>
+  <h1>For Lili ♡</h1>
+  <div class="subtitle">MADE WITH LOVE</div>
+  <div class="date">27 / 11 / 2026</div>
+  <p class="intro">Hola, Lili. Preparé algo especial para ti. Abre cada sobre cuando quieras y descubre lo que guarda. ♡</p>
+  <div class="decoration">♡　✦　♡</div>
+</header>
+
+<h2>✧ Tus sobres ✧</h2>
+
+<section class="envelope">
+  <button type="button" aria-expanded="false">
+    <span class="env-icon">✉</span><span class="env-title"><strong>Una carta para ti</strong><small>A LETTER FROM THE HEART</small></span><span class="chevron">⌄</span>
+  </button>
+  <div class="content">
+    <!-- Reemplaza el src por la URL de otra foto de Felix -->
+    <<div class="polaroid">
+  <img src="felix 1.jpg" alt="Foto de Felix - sección 1">
+  <p>Un recuerdo especial ♡</p>
+</div>
+    <h3>Dear Lili...</h3>
+    <p>Espero que estés bien. Este es un regalo que te hice. En serio, te agradezco todo lo que hiciste por mí. De verdad, gracias. Puse tu favorito MUAJEJE ♡</p>
+    <div class="note">♡ with love</div>
+  </div>
+</section>
+
+<section class="envelope">
+  <button type="button" aria-expanded="false">
+    <span class="env-icon">✉</span>
+    <span class="env-title">
+      <strong>Razones para sonreír</strong>
+      <small>A LITTLE REMINDER</small>
+    </span>
+    <span class="chevron">⌄</span>
+  </button>
+
+  <div class="content">
+    <div class="polaroid">
+      <img src="felix 2.jpg" alt="Foto de Felix - sección 2">
+      <p>Always by your side ♡</p>
+    </div>
+
+    <h3>You are special</h3>
+    <p>Tú sabes que no soy de muchas palabras, pero yo siempre seré tu foca. Todo te lo hice de corazón; solo quiero que seas feliz, así sea a mi lado o no. :P ♡ </p>
+
+    <div class="note">♡ always remember</div>
+  </div>
+</section>
+
+<section class="envelope">
+  <button type="button" aria-expanded="false">
+    <span class="env-icon">✉</span><span class="env-title"><strong>The Felix zone</strong><small>YOUR LITTLE SUNSHINE</small></span><span class="chevron">⌄</span>
+  </button>
+  <div class="content">
+    <div class="polaroid">
+  <img src="felix 3.jpg" alt="Foto de Felix - sección 3">
+  <p>My sunshine ♡</p>
+</div>
+    <h3>Your favorite person ♡</h3>
+    <p>A pesar de todas las cosas que pasaron, siempre me va a gustar molestarte y hacerte enojar, porque eres una persona muy especial para mí. Para que veas, mi causini. ♡.</p>
+    <div class="note">✦ stay happy</div>
+  </div>
+</section>
+
+<section class="envelope">
+  <button type="button" aria-expanded="false">
+    <span class="env-icon">✉</span><span class="env-title"><strong>Un último secreto</strong><small>ONE LAST SURPRISE</small></span><span class="chevron">⌄</span>
+  </button>
+  <div class="content">
+    <div class="polaroid">
+  <img src="felix 4.jpg" alt="Foto de Felix - sección 4">
+  <p>Forever a special memory ♡</p>
+</div>
+    <h3>For you, Lili</h3>
+    <p>Espero que esta fecha quede guardada como un recuerdo bonito. Gracias por ser tú. Te amo mucho. ♡</p>
+    <div class="note">♡ 27.11.26</div>
+  </div>
+</section>
+
+<h2>♫ Our little soundtrack</h2>
+
+<div class="player">
+  <img class="player-art"
+       src="portada cancion.jpg"
+       alt="Portada de Nothin' On You">
+
+  <div class="track">NOW PLAYING</div>
+  <div class="track-name">Nothin' On You</div>
+  <div class="artist">B.o.B · feat. Bruno Mars</div>
+
+  <div id="youtube-player" style="margin-top:14px"></div>
+</div>
+
+<footer>MADE ESPECIALLY FOR LILI · ♡ · 27.11.2026</footer>
+
+<div class="secret-box">
+  <button type="button" onclick="showSecret()">
+    Open my secret ♡
+  </button>
+
+  <p id="secret-message" style="display:none;">
+    Gracias por ser una persona tan especial.
+    Nunca olvides lo mucho que vales. ♡
+  </p>
+</div>
+
+</main>
+<script>
+document.querySelectorAll('.envelope button').forEach(button=>{
+  button.addEventListener('click',()=>{
+    const card=button.closest('.envelope');
+    const isOpen=card.classList.toggle('open');
+    button.setAttribute('aria-expanded',String(isOpen));
+  });
+});
+
+/* OPCIONAL: para poner la canción, reemplaza VIDEO_ID por el ID del video oficial.
+   Ejemplo de URL: https://www.youtube.com/watch?v=XXXXXXXXXXX
+   El ID es lo que aparece después de v= */
+const audio = new Audio(
+  "B.o.B - Nothin' On You (feat. Bruno Mars) [Official Video].mp3"
+);
+
+audio.preload = "metadata";
+
+document.getElementById('youtube-player').innerHTML = `
+  <div class="music-player">
+    <button id="play-music" class="apple-play">▶</button>
+    <input id="music-progress" type="range" min="0" max="100" value="0">
+  </div>
+`;
+
+const playButton = document.getElementById('play-music');
+const progress = document.getElementById('music-progress');
+
+playButton.addEventListener('click', async () => {
+  if (audio.paused) {
+    await audio.play();
+    playButton.textContent = "Ⅱ";
+  } else {
+    audio.pause();
+    playButton.textContent = "▶";
+  }
+});
+
+audio.addEventListener('timeupdate', () => {
+  if (audio.duration) {
+    progress.value = (audio.currentTime / audio.duration) * 100;
+  }
+});
+
+progress.addEventListener('input', () => {
+  if (audio.duration) {
+    audio.currentTime = (progress.value / 100) * audio.duration;
+  }
+});
+
+function showSecret() {
+  const message = document.getElementById('secret-message');
+
+  if (message.style.display === 'none') {
+    message.style.display = 'block';
+  } else {
+    message.style.display = 'none';
+  }
+}
+</script>
+
+<div class="stars">
+  <span>✦</span>
+  <span>✧</span>
+  <span>✦</span>
+  <span>✧</span>
+  <span>✦</span>
+  <span>✧</span>
+  <span>✦</span>
+</div>
+
+</body>
+</html>
